@@ -1,0 +1,442 @@
+{
+ "settings": {
+  "name": "Lezzet Sofrası",
+  "tagline": "Geleneksel lezzetler, ateşin başında",
+  "logo": "",
+  "cover": "",
+  "currency": "₺",
+  "accent": "#b3261e",
+  "theme": "auto",
+  "announcement": "Hoş geldiniz! Günün çorbası için garsonumuza sorun.",
+  "wifiName": "",
+  "wifiPass": "",
+  "phone": "",
+  "whatsapp": "",
+  "instagram": "",
+  "maps": "",
+  "hours": "Her gün 10:00 – 23:00",
+  "address": "",
+  "footer": "Fiyatlara KDV dahildir. Alerjen bilgisi için lütfen personelimize danışınız."
+ },
+ "categories": [
+  {
+   "id": "c1",
+   "name": "Çorbalar",
+   "icon": "🍲",
+   "hidden": false,
+   "items": [
+    {
+     "id": "i1",
+     "name": "Mercimek Çorbası",
+     "desc": "Süzme kırmızı mercimek, tereyağlı nane sosu ve limon ile.",
+     "price": 95,
+     "options": [],
+     "img": "",
+     "tags": [
+      "populer",
+      "vejetaryen"
+     ],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i2",
+     "name": "Ezogelin Çorbası",
+     "desc": "Bulgur, mercimek ve pul biberle geleneksel tarif.",
+     "price": 100,
+     "options": [],
+     "img": "",
+     "tags": [
+      "aci",
+      "vejetaryen"
+     ],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i3",
+     "name": "İşkembe Çorbası",
+     "desc": "Sarımsaklı sirke ve pul biber eşliğinde.",
+     "price": 140,
+     "options": [],
+     "img": "",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "name": "Mezeler",
+   "icon": "🥗",
+   "hidden": false,
+   "items": [
+    {
+     "id": "i4",
+     "name": "Humus",
+     "desc": "Nohut ezmesi, tahin, zeytinyağı ve pul biber.",
+     "price": 120,
+     "options": [],
+     "img": "",
+     "tags": [
+      "vegan",
+      "glutensiz"
+     ],
+     "allergens": [
+      "susam"
+     ],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i5",
+     "name": "Haydari",
+     "desc": "Süzme yoğurt, nane ve sarımsakla.",
+     "price": 110,
+     "options": [],
+     "img": "",
+     "tags": [
+      "vejetaryen"
+     ],
+     "allergens": [
+      "süt"
+     ],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i6",
+     "name": "Acılı Ezme",
+     "desc": "Domates, biber, soğan ve nar ekşisi.",
+     "price": 100,
+     "options": [],
+     "img": "",
+     "tags": [
+      "aci",
+      "vegan"
+     ],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i7",
+     "name": "Sigara Böreği",
+     "desc": "Beyaz peynirli, çıtır yufka. (4 adet)",
+     "price": 150,
+     "options": [],
+     "img": "",
+     "tags": [
+      "vejetaryen"
+     ],
+     "allergens": [
+      "gluten",
+      "süt"
+     ],
+     "soldOut": false,
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "name": "Izgaralar",
+   "icon": "🍖",
+   "hidden": false,
+   "items": [
+    {
+     "id": "i8",
+     "name": "Adana Kebap",
+     "desc": "Zırh kıyması, közlenmiş domates ve biber, lavaş ile.",
+     "price": 420,
+     "options": [
+      {
+       "label": "Yarım",
+       "price": 310
+      },
+      {
+       "label": "Tam",
+       "price": 420
+      }
+     ],
+     "img": "",
+     "tags": [
+      "populer",
+      "aci"
+     ],
+     "allergens": [
+      "gluten"
+     ],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i9",
+     "name": "Urfa Kebap",
+     "desc": "Acısız kıyma, közlenmiş sebze ve lavaş ile.",
+     "price": 420,
+     "options": [],
+     "img": "",
+     "tags": [],
+     "allergens": [
+      "gluten"
+     ],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i10",
+     "name": "Tavuk Şiş",
+     "desc": "Marine edilmiş tavuk göğsü, pilav ve közlenmiş sebze.",
+     "price": 340,
+     "options": [],
+     "img": "",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i11",
+     "name": "Kuzu Pirzola",
+     "desc": "Odun ateşinde, 250 gr, yanında pilav ile.",
+     "price": 780,
+     "options": [],
+     "img": "",
+     "tags": [
+      "sef"
+     ],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i12",
+     "name": "Karışık Izgara",
+     "desc": "Kuzu pirzola, köfte, tavuk şiş ve Adana. 2 kişilik.",
+     "price": 1450,
+     "options": [],
+     "img": "",
+     "tags": [
+      "sef",
+      "populer"
+     ],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "name": "Pide & Lahmacun",
+   "icon": "🫓",
+   "hidden": false,
+   "items": [
+    {
+     "id": "i13",
+     "name": "Lahmacun",
+     "desc": "İnce hamur, kıyma, domates ve maydanoz.",
+     "price": 120,
+     "options": [
+      {
+       "label": "1 adet",
+       "price": 120
+      },
+      {
+       "label": "3 adet",
+       "price": 330
+      }
+     ],
+     "img": "",
+     "tags": [
+      "populer"
+     ],
+     "allergens": [
+      "gluten"
+     ],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i14",
+     "name": "Kaşarlı Pide",
+     "desc": "Bol kaşar peynirli, fırında taze.",
+     "price": 260,
+     "options": [],
+     "img": "",
+     "tags": [
+      "vejetaryen"
+     ],
+     "allergens": [
+      "gluten",
+      "süt"
+     ],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i15",
+     "name": "Kuşbaşılı Pide",
+     "desc": "Dana kuşbaşı, yeşil biber ve domates.",
+     "price": 360,
+     "options": [],
+     "img": "",
+     "tags": [],
+     "allergens": [
+      "gluten"
+     ],
+     "soldOut": false,
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "name": "Tatlılar",
+   "icon": "🍯",
+   "hidden": false,
+   "items": [
+    {
+     "id": "i16",
+     "name": "Künefe",
+     "desc": "Antep peynirli, sıcak servis, fıstık ile. (Tek kişilik)",
+     "price": 220,
+     "options": [],
+     "img": "",
+     "tags": [
+      "populer",
+      "yeni"
+     ],
+     "allergens": [
+      "gluten",
+      "süt",
+      "fıstık"
+     ],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i17",
+     "name": "Fıstıklı Baklava",
+     "desc": "4 dilim, Antep fıstığı ile.",
+     "price": 260,
+     "options": [],
+     "img": "",
+     "tags": [],
+     "allergens": [
+      "gluten",
+      "fıstık"
+     ],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i18",
+     "name": "Sütlaç",
+     "desc": "Fırınlanmış, geleneksel tarif.",
+     "price": 130,
+     "options": [],
+     "img": "",
+     "tags": [
+      "vejetaryen",
+      "glutensiz"
+     ],
+     "allergens": [
+      "süt"
+     ],
+     "soldOut": false,
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "name": "İçecekler",
+   "icon": "🥤",
+   "hidden": false,
+   "items": [
+    {
+     "id": "i19",
+     "name": "Ayran",
+     "desc": "Ev yapımı, köpüklü.",
+     "price": 50,
+     "options": [],
+     "img": "",
+     "tags": [],
+     "allergens": [
+      "süt"
+     ],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i20",
+     "name": "Türk Çayı",
+     "desc": "İnce belli bardakta.",
+     "price": 30,
+     "options": [],
+     "img": "",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i21",
+     "name": "Türk Kahvesi",
+     "desc": "Közde, lokum ile.",
+     "price": 90,
+     "options": [],
+     "img": "",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i22",
+     "name": "Kola / Fanta / Sprite",
+     "desc": "330 ml kutu.",
+     "price": 65,
+     "options": [],
+     "img": "",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i23",
+     "name": "Şalgam Suyu",
+     "desc": "Acılı veya acısız.",
+     "price": 60,
+     "options": [],
+     "img": "",
+     "tags": [
+      "aci"
+     ],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    },
+    {
+     "id": "i24",
+     "name": "Su",
+     "desc": "0,5 lt.",
+     "price": 20,
+     "options": [],
+     "img": "",
+     "tags": [],
+     "allergens": [],
+     "soldOut": false,
+     "hidden": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>دليل التشغيل</title>
+<style>body{font:16px/1.7 system-ui,Tahoma,Arial;max-width:680px;margin:0 auto;padding:18px;background:#faf7f2;color:#211b18}h1{font-size:22px}h2{font-size:18px;margin-top:28px;border-bottom:2px solid #b3261e;padding-bottom:4px}code{background:#eee;padding:1px 6px;border-radius:6px;direction:ltr;unicode-bidi:embed}.n{background:#fff7e0;border:1px solid #f0dca0;border-radius:12px;padding:10px 14px}li{margin:6px 0}</style></head><body>
+<h1>🍽 دليل تشغيل المنيو (مجاني مدى الحياة)</h1>
+<p>الملفات: <code>index.html</code> (منيو الزبائن) · <code>admin.html</code> (لوحتك أنت) · <code>menu.json</code> (بيانات المنيو) · <code>qr.js</code> (مولّد الـQR).</p>
+<h2>الخطوة 1 — إنشاء حساب GitHub (مجاني)</h2>
+<ol><li>اذهب إلى github.com وسجّل حساباً. اختر اسم مستخدم بسيطاً ولا تغيّره لاحقاً (مثل <code>lezzet</code>).</li></ol>
+<h2>الخطوة 2 — إنشاء المستودع ورفع الملفات</h2>
+<ol><li>New repository ← الاسم: <code>menu</code> ← اختر <b>Public</b> ← Create.</li>
+<li>اضغط <b>uploading an existing file</b> وارفع الملفات الأربعة (index.html, admin.html, menu.json, qr.js) ← Commit changes.</li></ol>
+<h2>الخطوة 3 — تفعيل الموقع</h2>
+<ol><li>Settings ← Pages ← Source: <b>Deploy from a branch</b> ← Branch: <b>main</b> / (root) ← Save.</li>
+<li>بعد دقيقة يظهر رابط منيوك: <code>https://اسمك.github.io/menu/</code> — هذا هو رابط الـQR الثابت.</li></ol>
+<h2>الخطوة 4 — ربط لوحة التحكم (مرة واحدة)</h2>
+<ol><li>افتح <code>https://اسمك.github.io/menu/admin.html</code> ← تبويب 🔗 الربط.</li>
+<li>أنشئ توكن حسب الخطوات المكتوبة هناك (Contents: Read and write لمستودع menu فقط) والصقه ← «اختبار وحفظ».</li></ol>
+<h2>الخطوة 5 — الاستخدام اليومي</h2>
+<ul><li>عدّل الأصناف/الأسعار/الصور ثم اضغط <b>نشر التعديلات</b>؛ تظهر للزبائن خلال ~دقيقة.</li>
+<li>«نفد» يخفي الصنف مؤقتاً مع علامة Tükendi. «مخفي» يزيله بدون حذف.</li>
+<li>تبويب أدوات: زيادة كل الأسعار بنسبة % مع تقريب، ونسخة احتياطية.</li></ul>
+<h2>الخطوة 6 — طباعة الـQR</h2>
+<ol><li>لوحة التحكم ← تبويب QR ← تأكد من الرابط ← اختر عدد الطاولات (أو 0 لبطاقة واحدة) ← طباعة.</li></ol>
+<div class="n">✅ الـQR يحمل رابط الموقع فقط، فلا يتغير مهما عدّلت المنيو. لا تغيّر اسم المستخدم أو اسم المستودع أبداً. إذا أردت رابطاً مخصصاً (دومين خاص) فهذا اختياري وغير مجاني.</div>
+<h2>ملاحظات</h2><ul><li>التوكن يُحفظ على جوالك فقط؛ إن انتهت صلاحيته أنشئ غيره والصقه، والـQR لا يتأثر.</li><li>الصور تُضغط تلقائياً قبل الرفع. لا ترفع صوراً ثقيلة جداً.</li></ul>
+</body></html>
